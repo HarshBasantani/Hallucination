@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report - Hallucination Detection System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <nav>
+            <div class="nav-links">
+                <a href="dashboard.html">Dashboard</a>
+                <a href="analysis.html">New Analysis</a>
+                <a href="login.html">Logout</a>
+            </div>
+        </nav>
+        
+        <div class="report-container">
+            <div class="report-header">
+                <h1>HALLUCINATION DETECTION REPORT</h1>
+                <p>Detailed analysis of AI-generated responses</p>
+            </div>
+            
+            <div class="report-content">
+                <div class="report-main">
+                    <div class="report-section">
+                        <h3>Who invented the airplane?</h3>
+                        <div class="response-box">
+                            <strong>LLM Response</strong>
+                            <p>Elon Musk in 1903.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="report-details">
+                        <div class="detail-item">
+                            <strong>Detection Result</strong>
+                            <span class="hallucination-badge">✗ Hallucinated</span>
+                        </div>
+                        
+                        <div class="detail-item">
+                            <strong>Confidence Score</strong>
+                            <span>0.93</span>
+                        </div>
+                        
+                        <div class="detail-item evidence">
+                            <strong>Evidence</strong>
+                            <p>The Wright brothers invented the airplane in 1903.</p>
+                        </div>
+                        
+                        <div class="detail-item">
+                            <strong>Explanation</strong>
+                            <p>Mismatch found between model response and verified source.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="report-actions">
+                        <button class="report-button">DOWNLOAD AS PDF</button>
+                        <button class="report-button">VIEW SUMMARY CHART</button>
+                        <a href="dashboard.html" class="report-button secondary">BACK TO DASHBOARD</a>
+                    </div>
+                </div>
+                
+                <div class="report-sidebar">
+                    <div class="score-circle">
+                        <div class="score-value">87%</div>
+                        <div class="score-label">FACTUALITY SCORE</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

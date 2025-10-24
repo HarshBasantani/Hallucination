@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Hallucination Detection System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dashboard-body">
+    <div class="dashboard-container">
+        <div class="sidebar">
+            <h2>HALLUCINATION DETECTION DASHBOARD</h2>
+            <nav class="sidebar-nav">
+                <a href="index.html">HOME</a>
+                <a href="detection.html" class="active">DETECTION</a>
+                <a href="report.html">REPORTS</a>
+                <a href="login.html">LOGOUT</a>
+            </nav>
+        </div>
+        
+        <div class="dashboard-content">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>TOTAL DETECTIONS</h3>
+                    <p class="stat-number">0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>ACCURACY TREND</h3>
+                    <p class="stat-number">0%</p>
+                </div>
+            </div>
+            
+            <div class="dashboard-section">
+                <h3>MOST RECENT DETECTION</h3>
+                <div class="detection-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>TEXT</th>
+                                <th>RESULT</th>
+                                <th>CONFIDENCE</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td colspan="3" style="text-align: center; color: #00f3ff; padding: 40px;">
+                                    No detections yet. Start analyzing text to see results here.
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            
+            <div class="dashboard-section">
+                <h3>FACTUAL VS HALLUCINATED RATIO</h3>
+                <div class="ratio-chart">
+                    <div class="chart-visual">
+                        <div class="factual-bar" style="width: 0%"></div>
+                        <div class="hallucination-bar" style="width: 0%"></div>
+                    </div>
+                    <div class="chart-legend">
+                        <span class="factual-legend">FACTUAL (0%)</span>
+                        <span class="hallucination-legend">HALLUCINATION (0%)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

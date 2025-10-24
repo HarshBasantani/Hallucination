@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detailed Analysis - Hallucination Detection System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <nav>
+            <div class="nav-links">
+                <a href="dashboard.html">Dashboard</a>
+                <a href="detection.html">New Detection</a>
+                <a href="login.html">Logout</a>
+            </div>
+        </nav>
+        
+        <div class="analysis-container">
+            <div class="analysis-header">
+                <h1>HALLUCINATION DETECTION SYSTEM</h1>
+                <p>Detects and explains when AI-generated responses are factually incorrect</p>
+            </div>
+            
+            <div class="input-section">
+                <textarea placeholder="Enter your question or AI-generated text here..."></textarea>
+                <button class="detect-button">DETECT HALLUCINATION</button>
+            </div>
+            
+            <div class="results-section">
+                <div class="result-status factual">
+                    <h3>Factually Correct</h3>
+                    <p>Confidence: <strong>0.82</strong></p>
+                </div>
+                
+                <div class="evidence-section">
+                    <h4>EVIDENCE</h4>
+                    <p>The airplane was invented by the Wright brothers in 1903 (source: Wikipedia)</p>
+                </div>
+                
+                <div class="visual-analytics">
+                    <h4>VISUAL ANALYTICS</h4>
+                    <div class="chart-placeholder">
+                        <!-- Chart will go here -->
+                    </div>
+                </div>
+                
+                <div class="action-buttons">
+                    <button class="secondary-button">RUN NEW DETECTION</button>
+                    <button class="secondary-button">DOWNLOAD REPORT</button>
+                    <a href="report.html" class="secondary-button">VIEW REPORT</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
